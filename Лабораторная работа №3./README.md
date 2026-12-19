@@ -23,11 +23,11 @@
 
 | Слой | Где лежит |
 |---|---|
-| Данные (Hibernate/JPA) | `library/entity`, `library/repository` |
-| Бизнес-логика (Spring Beans) | `library/service` |
-| REST API | `library/controller` |
-| XSL-фильтр | `library/web/XslFilter.java` |
-| Статическая часть (XSL, стартовая страница) | `src/main/resources/static` |
+| Данные (Hibernate/JPA) | `entity`, `repository` |
+| Бизнес-логика (Spring Beans) | `service` |
+| REST API | `controller` |
+| XSL-фильтр | `web/XslFilter` |
+| Статическая часть (XSL, стартовая страница) | `src/resources/static` |
 
 ## Задание 2. REST API
 
