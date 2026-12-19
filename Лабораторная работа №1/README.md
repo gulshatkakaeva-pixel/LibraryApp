@@ -6,9 +6,9 @@
 
 | Слой | Технология | Где лежит |
 |---|---|---|
-| Данные | JPA-сущности `Author`, `Book` | `src/main/java/library/entity` |
-| Бизнес-логика | Stateless EJB `AuthorService`, `BookService` | `src/main/java/library/ejb` |
-| Представление | Servlet + JSP (JSTL) | `src/main/java/library/web`, `src/main/webapp` |
+| Данные | JPA-сущности `Author`, `Book` | `src/java/entity` |
+| Бизнес-логика | Stateless EJB `AuthorService`, `BookService` | `src/java/ejb` |
+| Представление | Servlet + JSP (JSTL) | `src/java/web`, `src/webapp` |
 
 База данных: PostgreSQL, скрипт создания и наполнения — `sql/create_db.sql`.
 Приложение умеет добавлять, редактировать и удалять и авторов, и книги.
