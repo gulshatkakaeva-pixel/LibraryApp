@@ -1,6 +1,5 @@
 -- Создание и заполнение базы данных "Библиотека"
 -- Запуск:  psql -U postgres -f sql/create_db.sql
--- (если база library уже есть, сначала удалите её: DROP DATABASE library;)
 
 CREATE DATABASE library;
 \c library
