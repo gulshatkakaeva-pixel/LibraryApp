@@ -6,9 +6,9 @@
 
 | Слой | Технология | Где лежит |
 |---|---|---|
-| Данные | Hibernate/JPA-сущности `Author`, `Book` + репозитории Spring Data | `library/entity`, `library/repository` |
-| Бизнес-логика | Spring Beans (`@Service`) `AuthorService`, `BookService` | `library/service` |
-| Представление | Spring MVC (`@Controller`) + шаблоны Thymeleaf | `library/controller`, `resources/templates` |
+| Данные | Hibernate/JPA-сущности `Author`, `Book` + репозитории Spring Data | `entity`, `repository` |
+| Бизнес-логика | Spring Beans (`@Service`) `AuthorService`, `BookService` | `service` |
+| Представление | Spring MVC (`@Controller`) + шаблоны Thymeleaf | `controller`, `resources/templates` |
 
 Настройки подключения к БД и Hibernate — в `src/main/resources/application.properties`.
 Приложение умеет добавлять, редактировать и удалять и авторов, и книги.
